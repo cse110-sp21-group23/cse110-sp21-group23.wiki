@@ -1,6 +1,8 @@
 # Welcome to the 23AndMe Bullet Journal wiki!
 
 # Onboarding
+Welcome to our project, below are the steps needed to run our project on your local machine!
+
 ## Cloning the repository
 1. Fork the repository.
    - Login to Github, go to the main page of our project, and click the fork button
@@ -10,7 +12,7 @@
    - You will now have your own local copy of our project and you can start working on it!
 ## Building the App
 1. Install the required npm modules
-   - In your terminal, type `npm init -y`. This will install the necessary things to build our app
+   - In your terminal, type `npm init`. This will install the necessary things to build our app
 ## Deploy the App
 1. Use `npm run dev` to deploy the app
    - In your terminal, navigate to the frontend folder (`cse110-sp21-group23/source/frontend`)
